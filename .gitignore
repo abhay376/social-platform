@@ -1,0 +1,17 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+
+# Environment variables
+.env
+.env.local
+
+# Build files
+client/build/
+server/build/
+
+# OS
+.DS_Store
+Thumbs.db
